@@ -59,6 +59,7 @@ Platforms for building, deploying, and managing AI agents and multi-agent system
 | [Stack AI](https://www.stack-ai.com) | Enterprise AI workflow platform, SOC 2, on-prem options | ❌ |
 | [Cogniflow](https://www.cogniflow.ai) | No-code document processing and image analysis AI | ✅ Limited |
 | [Clay](https://www.clay.run) | AI-powered lead enrichment and personalized outreach at scale | ✅ Limited |
+| [Agent Barn](https://github.com/aai-labs/agent-barn) | Open-source (Apache-2.0) control plane that runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster and records every conversation, tool call, log and cost | ✅ Open source |
 
 ---
 

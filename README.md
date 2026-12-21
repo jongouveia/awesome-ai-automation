@@ -150,6 +150,7 @@ Platforms for building, deploying, and managing AI agents and multi-agent system
 - **OpenAI + n8n**: RAG pipelines, AI email responders, Slack bots
 - **Claude + n8n**: Document processors, content generators
 - **Ollama + n8n**: Local LLM-powered workflows (self-hosted)
+- [Image task recovery in n8n](https://docs.acedata.cloud/en/integrations/n8n-gpt-image) — Look up an earlier GPT Image request by its trace ID before retrying a generation.
 
 ---
 

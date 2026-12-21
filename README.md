@@ -150,6 +150,7 @@ Platforms for building, deploying, and managing AI agents and multi-agent system
 - **OpenAI + n8n**: RAG pipelines, AI email responders, Slack bots
 - **Claude + n8n**: Document processors, content generators
 - **Ollama + n8n**: Local LLM-powered workflows (self-hosted)
+- **[Ollama + n8n metering demo](https://github.com/neomundi-io/neomundi-integrations/blob/2e8925903fe201c1363ab2c54d7d3ebaa397f499/integrations/n8n/DEMO.md)**: Importable support-ticket workflow that shows which token counts reach the measurement step across three local Ollama call paths.
 
 ---
 
